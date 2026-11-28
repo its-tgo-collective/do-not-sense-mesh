@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use the DNS-Mesh concept or code, please cite it as below."
+title: "Do-Not-Sense Mesh (DNS-Mesh) — The Physical Layer Privacy Shield"
+type: software
+version: 1.0.0
+doi: 10.5281/zenodo.XXXXXXXXX # Trage hier die DOI ein, die Zenodo dir nach dem Release gibt
+date-released: 2026-11-28
+license: CC0-1.0
+repository-code: "https://github.com/its-tgo-collective/do-not-sense-mesh"
+authors:
+  - name: "The ITS-TGO Collective"
+references:
+  - type: generic
+    title: "Individual Tech Seal (ITS) – Specification & Framework"
+    doi: 10.5281/zenodo.24055640
+  - type: generic
+    title: "TGO – Tech-Governance-Organization"
+    doi: 10.5281/zenodo.24056813
+  - type: generic
+    title: "ITS Art & NFT Protocol"
+    doi: 10.5281/zenodo.24093654
