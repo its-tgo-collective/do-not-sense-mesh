@@ -1,0 +1,40 @@
+{
+  "title": "Do-Not-Sense Mesh (DNS-Mesh) — The Physical Layer Privacy Shield",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-11-28",
+  "license": "CC0-1.0",
+  "access_right": "open",
+  "creators": [
+    { "name": "The ITS-TGO Collective" }
+  ],
+  "keywords": [
+    "6G",
+    "ISAC",
+    "Privacy",
+    "Zero-Trust",
+    "RF-Fingerprinting",
+    "Ghost-Echo",
+    "Data-Sovereignty"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24055640",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "10.5281/zenodo.24056813",
+      "relation": "isGovernedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "10.5281/zenodo.24093654",
+      "relation": "references",
+      "resource_type": "other"
+    }
+  ],
+  "communities": [
+    { "identifier": "its-collective" }
+  ]
+}
