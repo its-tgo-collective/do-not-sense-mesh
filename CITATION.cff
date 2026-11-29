@@ -3,6 +3,7 @@ message: "If you use the DNS-Mesh concept or code, please cite it as below."
 title: "Do-Not-Sense Mesh (DNS-Mesh) — The Physical Layer Privacy Shield"
 type: software
 version: 1.0.0
+doi: "10.5281/zenodo.24660460"
 date-released: 2026-11-28
 license: CC0-1.0
 repository-code: "https://github.com/its-tgo-collective/do-not-sense-mesh"
