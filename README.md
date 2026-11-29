@@ -1,7 +1,7 @@
 # Do-Not-Sense Mesh (DNS-Mesh)
 **The Physical Layer Privacy Shield for the 6G Era**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24660460.svg)](https://doi.org/10.5281/zenodo.24660460)
 
 ## The Core Problem
 With the rollout of 6G and ISAC (Integrated Sensing and Communication), the physical space becomes a surveillance grid. Every device becomes a radar target, and every movement is analyzed by the network. The current approach of "jamming" is illegal, disrupts critical infrastructure, and violates regulatory laws.
@@ -25,4 +25,4 @@ This repository is the physical enforcement arm of a four-part ecosystem. It is 
 
 ## Licensing
 *   **The Concept Text:** CC0 1.0 Universal (Public Domain). Free to share and adapt.
-*   **The Code and Hardware:** ITS Public License v1.1. Any implementation is strictly bound to the Core Intent (protection of citizens, prevention of regulatory capture, anti-monopoly). 
+*   **The Code and Hardware:** ITS Public License v1.1. Any implementation is strictly bound to the Core Intent (protection of citizens, prevention of regulatory capture, anti-monopoly).
