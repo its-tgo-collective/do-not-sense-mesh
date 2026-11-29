@@ -2,22 +2,27 @@
 **The Physical Layer Privacy Shield for the 6G Era**
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXXXX)
-*(Ersetze XXXXXX später mit der echten DOI)*
 
 ## The Core Problem
-With the rollout of 6G and ISAC (Integrated Sensing and Communication), the physical space becomes a surveillance grid. Every device becomes a radar target. The current approach of "jamming" is illegal and disrupts critical infrastructure.
+With the rollout of 6G and ISAC (Integrated Sensing and Communication), the physical space becomes a surveillance grid. Every device becomes a radar target, and every movement is analyzed by the network. The current approach of "jamming" is illegal, disrupts critical infrastructure, and violates regulatory laws.
 
 ## The Solution: Zero Trust in the Air
-The DNS-Mesh is a decentralized, cooperative defense network. It gives users absolute sovereignty over their physical presence. It uses **RF-Fingerprinting (SEI)** to identify sensors. If a sensor is not authorized by the TGO, the mesh generates a **"Ghost Echo"** (destructive interference + synthetic diffusion noise) that makes the user physically invisible to the radar, without jamming the network.
+The DNS-Mesh is a decentralized, cooperative defense network. It gives users absolute sovereignty over their physical presence. 
+It uses **RF-Fingerprinting (SEI)** to identify sensors. If a sensor is not authorized by the TGO, the mesh generates a **"Ghost Echo"** (destructive interference + synthetic diffusion noise) that makes the user physically invisible to the radar, without jamming the network.
 
 ## Ecosystem Integration
-This repository is the physical enforcement arm of a four-part ecosystem:
-1.  **[ITS Framework (Concept DOI: 10.5281/zenodo.24055640)](https://doi.org/10.5281/zenodo.24055640):** Defines the Aura (Biography Fragment) and the Z6 Hardware rules.
-2.  **[TGO Framework (Concept DOI: 10.5281/zenodo.24056813)](https://doi.org/10.5281/zenodo.24056813):** Provides the unbestechliche (incorruptible) governance and the Authorized Sensing Registry.
-3.  **[ITS Art & NFT Protocol (Concept DOI: 10.5281/zenodo.24093654)](https://doi.org/10.5281/zenodo.24093654):** Defines "Creative Sanctuaries" where artists can hide from physical sensing.
+This repository is the physical enforcement arm of a four-part ecosystem. It is cryptographically and legally bound to:
+
+1.  **[ITS Framework (Concept DOI: 10.5281/zenodo.24055640)](https://doi.org/10.5281/zenodo.24055640):** Defines the Aura (Biography Fragment) and the Z6 Hardware rules. The DNS-Mesh operates exclusively on devices with a verified ITS Hardware Root-of-Trust.
+2.  **[TGO Framework (Concept DOI: 10.5281/zenodo.24056813)](https://doi.org/10.5281/zenodo.24056813):** Provides the incorruptible governance. The TGO maintains the "Authorized Sensing Registry". Unauthorized sensors are blacklisted and neutralized by the DNS-Mesh via TGO-certificate enforcement.
+3.  **[ITS Art & NFT Protocol (Concept DOI: 10.5281/zenodo.24093654)](https://doi.org/10.5281/zenodo.24093654):** Defines "Creative Sanctuaries". Physical artists can declare their workspaces as "Do-Not-Sense Zones" using the DNS-Mesh, ensuring physical privacy during the creative process.
 
 ## Repository Structure
-*   `/DNS_MESH_SPEC.md`: The complete technical specification.
-*   `/reference/src/`: Rust reference implementation (Signal processing, SEI, Ghost Echo).
-*   `/spec/`: TLA+ formal verification (Proving `NoAttackOnTGO`).
-*   `/hardware/`: Verilog/ASIC hardware description (Z6 safety guard & eFuse burn).
+*   `/DNS_MESH_SPEC.md` : The complete technical specification and threat model.
+*   `/reference/src/` : Rust reference implementation (Signal processing, SEI, Ghost Echo).
+*   `/spec/` : TLA+ formal verification (Proving the `NoAttackOnTGO` invariant).
+*   `/hardware/` : Verilog/ASIC hardware description (Z6 safety guard & eFuse burn).
+
+## Licensing
+*   **The Concept Text:** CC0 1.0 Universal (Public Domain). Free to share and adapt.
+*   **The Code and Hardware:** ITS Public License v1.1. Any implementation is strictly bound to the Core Intent (protection of citizens, prevention of regulatory capture, anti-monopoly). 
