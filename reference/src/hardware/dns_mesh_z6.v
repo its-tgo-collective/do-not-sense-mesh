@@ -184,3 +184,42 @@ module lfsr_32 (
     end
 endmodule
 ```
+
+// SPDX-License-Identifier: ITS-1.1
+// Z6 Transition Hardware Enforcer
+
+module z6_transition_enforcer (
+    input  wire        clk,
+    input  wire        rst_n,
+    input  wire [31:0] current_time,     // Unix Timestamp
+    input  wire [31:0] tgo_deadline,     // From TGO Smart Contract (burned into register)
+    
+    // Data Inputs
+    input  wire        unprotected_data_in, // Is the incoming data in old format?
+    output wire        allow_processing,    // Can the hardware process this?
+    
+    // First Mover Hardware Flag
+    output wire        early_adopter_led,   // Physical indicator (burned into eFuse)
+    input  wire        burn_early_fuse      // Trigger to burn the first-mover fuse
+);
+
+    reg early_adopter_fuse; // WORM (Write Once Read Many) storage
+
+    // Hardware compares current time with the TGO deadline
+    wire deadline_passed = (current_time >= tgo_deadline);
+
+    // If deadline has passed AND data is unprotected -> BLOCK
+    assign allow_processing = (!deadline_passed) || (!unprotected_data_in);
+
+    // The First Mover Fuse
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            early_adopter_fuse <= 1'b0;
+        end else if (burn_early_fuse && !deadline_passed) begin
+            early_adopter_fuse <= 1'b1; // Once burned, never resets
+        end
+    end
+
+    assign early_adopter_led = early_adopter_fuse;
+
+endmodule
