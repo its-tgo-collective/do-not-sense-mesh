@@ -133,3 +133,63 @@ Spec == Init /\ [][Next]_vars
 
 =============================================================================
 ```
+
+---------------------------- MODULE Transition ----------------------------
+EXTENDS Naturals, Sequences
+
+CONSTANTS Nodes, TGO_Deadline, Time
+
+VARIABLES 
+    state,              \* State of the node
+    time_joined,        \* When the node joined
+    z6_unprotected_accepted, \* Can this node accept pre-migration data?
+    reward_multiplier,  \* First mover bonus
+    early_adopter       \* Boolean
+
+vars == <<state, time_joined, z6_unprotected_accepted, reward_multiplier, early_adopter>>
+
+Init ==
+    /\ state = "PRE_MIGRATION"
+    /\ time_joined = 0
+    /\ z6_unprotected_accepted = TRUE
+    /\ reward_multiplier = 0
+    /\ early_adopter = FALSE
+
+\* A node tries to join the new system
+JoinSystem(node_time) ==
+    /\ state = "PRE_MIGRATION"
+    /\ time_joined' = node_time
+    /\ \/ (node_time < TGO_Deadline) ->  \* First Mover
+            /\ state' = "MIGRATED_EARLY"
+            /\ reward_multiplier' = 3   \* e.g., 3x multiplier
+            /\ early_adopter' = TRUE
+            /\ z6_unprotected_accepted' = FALSE
+       \/ (node_time >= TGO_Deadline) -> \* Late Mover
+            /\ state' = "MIGRATED_LATE"
+            /\ reward_multiplier' = 1   \* Standard rate
+            /\ early_adopter' = FALSE
+            /\ z6_unprotected_accepted' = FALSE
+
+\* The Z6 hardware enforces the deadline
+Z6_Hardware_Enforce ==
+    /\ state \in {"MIGRATED_EARLY", "MIGRATED_LATE"}
+    /\ time_joined > TGO_Deadline
+    /\ z6_unprotected_accepted' = FALSE
+
+Next == 
+    \/ \E t \in 0..100 : JoinSystem(t)
+    \/ Z6_Hardware_Enforce
+
+\* SAFETY INVARIANT
+\* No node can accept unprotected data after the deadline
+NoUnprotectedAfterDeadline ==
+    \A t \in 0..100 :
+        (t > TGO_Deadline) => z6_unprotected_accepted = FALSE
+
+\* LIVENESS INVARIANT
+\* Everyone must eventually migrate or be excluded
+EventuallyMigrate ==
+    (state = "PRE_MIGRATION") ~> (state \in {"MIGRATED_EARLY", "MIGRATED_LATE"})
+
+Spec == Init /\ [][Next]_vars /\ NoUnprotectedAfterDeadline /\ EventuallyMigrate
+=============================================================================
