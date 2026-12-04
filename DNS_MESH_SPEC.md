@@ -92,3 +92,9 @@ Sensing_{Result} = \text{Empty Room} + \Sigma_{synthetic}
 *   **Threat: The Attacker uses a TGO-Certified ID.** -> *Mitigation:* TGO certificates are hardware-bound (Z6) and expire quickly. If a certificate is stolen or misused, the TGO revokes it via Smart Contract, and the mesh immediately updates its blacklist.
 *   **Threat: The Attacker uses extreme power (Overpowering).** -> *Mitigation:* The mesh does not fight power with power. It adapts to the extreme power by creating a "synthetic shadow" that absorbs the excess energy.
 *   **Threat: Bystanders without the app.** -> *Mitigation:* The mesh signals are highly directional. They only obfuscate the specific users within the cluster. Bystanders remain visible, which is a known limitation and a point of ethical debate within the TGO.
+
+## 7. The Physical Tipping Point
+
+In the 6G era, standing still means being tracked.
+*   **Early Mesh Advantage:** The first 1,000 nodes in a geographic region establish the "Ghost Echo" baseline. Early adopters get permanent hardware priority.
+*   **Late Adopter Consequence:** If a user joins the mesh late, the TGO-certified nodes have already established the local network, but latecomers must pay a higher "mesh entry fee" (in tokens) to cover the infrastructure costs they missed.
