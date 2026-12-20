@@ -1,8 +1,10 @@
 {
   "title": "Do-Not-Sense Mesh (DNS-Mesh) — The Physical Layer Privacy Shield",
+  "description": "Decentralized cooperative defense network against unauthorized 6G-ISAC sensing: RF-Fingerprinting (SEI), Ghost Echo (destructive interference and synthetic diffusion noise), Ambient Swarm Protocol (VRF, Poisson Timing, Channel Hopping), and Fractal Command Consensus. Concept and architectural texts are released under CC0-1.0; specifications, reference implementations, formal verification, hardware designs, and .seal/Z6 definitions are released under the ITS Public License v1.2.0 (see LICENSE.md and NOTICE.md).",
   "upload_type": "software",
-  "version": "1.0.0",
-  "publication_date": "2026-11-28",
+  "version": "1.2.0",
+  "publication_date": "2026-12-20",
+  "language": "eng",
   "license": "CC0-1.0",
   "access_right": "open",
   "creators": [
@@ -15,13 +17,16 @@
     "Zero-Trust",
     "RF-Fingerprinting",
     "Ghost-Echo",
-    "Data-Sovereignty"
+    "Data-Sovereignty",
+    "ambient-swarm",
+    "channel-hopping",
+    "fractal-consensus"
   ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.24055640",
       "relation": "isPartOf",
-      "resource_type": "other"
+      "resource_type": "software"
     },
     {
       "identifier": "10.5281/zenodo.24056813",
@@ -31,11 +36,17 @@
     {
       "identifier": "10.5281/zenodo.24093654",
       "relation": "references",
-      "resource_type": "other"
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.24698749",
+      "relation": "references",
+      "resource_type": "software"
     }
   ],
   "communities": [
     { "identifier": "its-collective" }
   ],
-  "grants": []
+  "grants": [],
+  "notes": "Concept and architectural texts: CC0-1.0. Specifications, reference implementations, formal verification, hardware designs, and .seal/Z6 definitions: ITS Public License v1.2.0 (see LICENSE.md and NOTICE.md). Names ITS, TGO, Aura, Z6 are reserved trademarks."
 }
