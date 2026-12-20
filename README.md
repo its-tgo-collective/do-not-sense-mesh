@@ -23,6 +23,12 @@ This repository is the physical enforcement arm of a four-part ecosystem. It is 
 *   `/spec/` : TLA+ formal verification (Proving the `NoAttackOnTGO` invariant).
 *   `/hardware/` : Verilog/ASIC hardware description (Z6 safety guard & eFuse burn).
 
-## Licensing
-*   **The Concept Text:** CC0 1.0 Universal (Public Domain). Free to share and adapt.
-*   **The Code and Hardware:** ITS Public License v1.1. Any implementation is strictly bound to the Core Intent (protection of citizens, prevention of regulatory capture, anti-monopoly).
+## License
+
+- Concept and philosophical texts (e.g. MANIFESTO.md, ECOSYSTEM_MAP.md): CC0-1.0
+- Specifications, reference implementations, contracts, .seal and Z6 definitions:
+  ITS Public License v1.2.0 (see LICENSE.md)
+- Names "ITS", "TGO", "Aura", "Z6": trademarks of The ITS Collective; no
+  trademark license granted
+
+See NOTICE.md for licensor identification, Core Intent, and contract addresses.
