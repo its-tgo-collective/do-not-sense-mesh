@@ -1,3 +1,26 @@
+---
+title: Do-Not-Sense Mesh (DNS-Mesh) — The Physical Layer Privacy Shield
+version: 1.2.0
+status: Released
+date-released: 2026-12-20
+license: ITS Public License v1.2.0 (concept text: CC0-1.0; see LICENSE.md and NOTICE.md)
+related:
+  - id: 10.5281/zenodo.24055640
+    relation: isPartOf
+    description: Individual Tech Seal (ITS)
+  - id: 10.5281/zenodo.24056813
+    relation: isPartOf
+    description: TGO Framework
+  - id: 10.5281/zenodo.24093654
+    relation: references
+    description: ITS Art & NFT Protocol
+  - id: 10.5281/zenodo.24698749
+    relation: references
+    description: Neutral Federated Oracle (NFO)
+authors:
+  - name: The ITS-TGO Collective
+---
+
 # Do-Not-Sense Mesh (DNS-Mesh) — The Physical Layer Privacy Shield
 
 Version: 1.2.0  
