@@ -8,6 +8,11 @@ for specifications, reference implementations, hardware designs, and .seal/Z6
 definitions. Concept and architectural texts (DNS_MESH_SPEC.md concept sections,
 AMBIENT_SWARM_PROTOCOL.md) are released under CC0-1.0.
 
+## Record Identifiers
+
+- Version DOI (v1.2.0): 10.5281/zenodo.25455391
+- Concept DOI: 10.5281/zenodo.24660460
+
 ## 1. Licensor and legal identification (to be completed)
 
 - Original Creator: <name>
