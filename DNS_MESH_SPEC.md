@@ -120,3 +120,8 @@ In the 6G era, standing still means being tracked.
 ## 8. Relation to Value Capture and Usage Attestation
 
 DNS-Mesh protects the physical layer around `.seal` and Z6 devices (Do-Not-Sense Zones). Unauthorized 6G-ISAC sensing that bypasses the perimeter may serve as supplementary Physical-Layer Evidence in a Usage or Violation Attestation under NFO/TGO Multi-Eye quorum rules. No separate token or contract is issued by DNS-Mesh itself; settlement occurs through `ITSQuoteEngine` / `ITSRoyaltyEngine` in SAU where applicable.
+
+Physical-layer evidence may be attached to a UsageMarker or
+ViolationMarker in the provenance registry flow. Issuance of a public
+registry entry requires private notice, response window, Counter-Quorum,
+and Multi-Eye confirmation (see PROVENANCE_ATTESTATION_AND_PUBLIC_REGISTRY_SPEC.md).
